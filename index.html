@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UrbanCart | Online Shopping Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="website-wrapper">
+
+        <!-- Header -->
+        <header>
+
+
+            <div class="top-heading">
+                <h2>Urban<span>Cart.</span></h2>
+                <p>A modern shopping experience built with HTML, CSS & JavaScript</p>
+            </div>
+
+            <!-- Navbar -->
+            <nav class="navbar">
+
+                <a href="#" class="nav-logo">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>UrbanCart</span>
+                </a>
+
+                <div class="nav-location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <small>Delivering to</small>
+                        <strong>India</strong>
+                    </div>
+                </div>
+
+                <div class="nav-search">
+                    <select class="search-select" aria-label="Product category">
+                        <option>All</option>
+                        <option>Fashion</option>
+                        <option>Electronics</option>
+                        <option>Home</option>
+                    </select>
+
+                    <input type="search" placeholder="Search products..." class="search-input"
+                        aria-label="Search products">
+
+                    <button class="search-icon" type="button" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+
+                <div class="nav-actions">
+
+                    <div class="nav-signin">
+                        <i class="fa-regular fa-user"></i>
+                        <div>
+                            <small>Hello, Welcome</small>
+                            <strong>My Account</strong>
+                        </div>
+                    </div>
+
+                    <div class="nav-orders">
+                        <i class="fa-solid fa-box"></i>
+                        <div>
+                            <small>Track your</small>
+                            <strong>Orders</strong>
+                        </div>
+                    </div>
+
+                    <div class="nav-cart">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Cart</span>
+                        <span id="cart-count">0</span>
+                    </div>
+                </div>
+
+            </nav>
+
+            <!-- Educational Notice -->
+            <div class="demo-notice">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>
+                    <strong>Educational Demo:</strong>
+                    An independent frontend practice project inspired by popular e-commerce websites. No real products,
+                    orders or payments, and no personal information is collected.
+                </p>
+            </div>
+
+            <!-- Category Panel -->
+            <div class="panel">
+
+                <div class="panel-all">
+                    <i class="fa-solid fa-bars"></i>
+                    <span>All Categories</span>
+                </div>
+
+                <div class="panel-opt">
+                    <a href="#shop-section">New Arrivals</a>
+                    <a href="#shop-section">Fashion</a>
+                    <a href="#shop-section">Electronics</a>
+                    <a href="#shop-section">Home & Living</a>
+                    <a href="#shop-section">Beauty</a>
+                    <a href="#shop-section">Toys</a>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+
+            <div class="hero-overlay">
+
+                <div class="hero-content">
+
+
+                    <span class="hero-tag">
+                        <i class="fa-solid fa-star"></i>
+                        DISCOVER SOMETHING NEW
+                    </span>
+
+                    <h1>Your Next Favourite <span>Find.</span></h1>
+                    <p>
+                        From wardrobe picks to home essentials, find what fits
+                        your life in one simple place.
+                    </p>
+
+                    <a href="#shop-section" class="hero-btn">
+                        Explore Collection
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom-text">
+                <span><i class="fa-solid fa-truck-fast"></i> Explore collections</span>
+                <span><i class="fa-solid fa-star"></i> Discover new picks</span>
+                <span><i class="fa-solid fa-heart"></i> Find your favourites</span>
+            </div>
+
+        </section>
+
+        <!-- Shop Section -->
+        <main class="shop-section" id="shop-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">OUR COLLECTION</span>
+                    <h2>Explore Categories</h2>
+                    <p>Everything for your home and wardrobe.</p>
+                </div>
+
+                <a href="#shop-section" class="view-all">
+                    View Collections <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Card 1 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box1_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">STYLE & FASHION</span>
+                            <h3>Clothes</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box2_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">EVERYDAY ESSENTIALS</span>
+                            <h3>Health & Personal Care</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box3_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">HOME COLLECTION</span>
+                            <h3>Furniture</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box4_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">LATEST GADGETS</span>
+                            <h3>Electronics</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box5_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">BEAUTY & CARE</span>
+                            <h3>Beauty Picks</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box6_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">FOR YOUR PETS</span>
+                            <h3>Pet Care</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 7 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box7_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">FUN & PLAY</span>
+                            <h3>New Arrivals in Toys</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 8 -->
+                <article class="box">
+                    <div class="box-content">
+                        <div class="box-img" style="background-image: url('images/box8_image.jpg');">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">TRENDING NOW</span>
+                            <h3>Fashion Trends</h3>
+                            <a href="#shop-section" class="text-decoration-none">
+                                Explore More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <button class="add-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+
+            <a href="#" class="back-to-top">
+                Back to Top <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+            <div class="foot-panel2">
+
+                <div class="footer-column">
+                    <h3>About This Project</h3>
+                    <span>Built with HTML, CSS & JavaScript</span>
+                    <span>Fully responsive layout</span>
+                    <span>Add to Cart demo</span>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Explore Categories</h3>
+                    <a href="#shop-section">Clothing</a>
+                    <a href="#shop-section">Electronics</a>
+                    <a href="#shop-section">Furniture</a>
+                    <a href="#shop-section">Personal Care</a>
+                </div>
+
+            </div>
+
+            <div class="foot-panel3">
+                <a href="#" class="footer-logo">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    UrbanCart.
+                </a>
+            </div>
+
+            <div class="foot-panel4">
+                <div class="copyright">
+                    © 2026 UrbanCart | Independent Educational Project
+                </div>
+            </div>
+
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
