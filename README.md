@@ -3,7 +3,7 @@
 A responsive e-commerce landing page built as a frontend practice project.
 It features a category grid, a search bar UI, and a working "Add to Cart" counter.
 
-**Live demo:** https://shweta-urbancart.netlify.app
+**Live demo:** https://urbancart-demo.netlify.app/
 
 > Educational demo. It has no real products, orders or payments, and it
 > collects no personal information.
